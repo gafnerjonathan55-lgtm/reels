@@ -4,7 +4,7 @@ Account: faceless English "mind-blowing facts" Reels page **@gafnerjonathan55** 
 Goal: every evening have exactly 3 new videos waiting as Buffer drafts, then tell the owner (in Hebrew)
 so he approves them on the approval page. Nothing is ever published without his approval: only create **drafts**.
 
-Approval page (owner opens it, approves or deletes; it schedules approved posts at 15:35 / 19:35 / 23:35 Israel time):
+Approval page (owner opens it, approves or deletes; it schedules approved posts at 16:35 / 19:35 / 02:35 Israel time = 9:35am / 12:35pm / 7:35pm New York):
 https://claude.ai/artifact/Se9rvxTpZoZhwNGXgFzuh7
 
 ## IDs
