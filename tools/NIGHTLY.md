@@ -55,3 +55,6 @@ https://claude.ai/artifact/Se9rvxTpZoZhwNGXgFzuh7
    "🎬 3 סרטונים מחכים לאישור" + one line per video (the hook in English + link to the video file),
    then the approval page link, then how many ready videos are left in the queue.
    If something failed (e.g. GitHub push, Cloudinary, Buffer), say so clearly at the top.
+   Then add the evening stats section: follow `tools/REPORT_STATS.md` (stats on the last 6 published videos,
+   and the TikTok supply check whose red line goes FIRST in the message when it applies).
+   Always send the whole message with the PushNotification tool at the end of the run.
