@@ -12,21 +12,22 @@ never post, schedule, edit or delete anything while collecting stats. Write the 
    TikTok (connector `tiktok_organic`): total_followers_count and per-video views / likes / shares.
    If Windsor says the trial/plan ended, skip it and say so in one line.
 3. For each of the 6 videos, one short line: hook (a few English words) + views, likes, shares per platform
-   (IG / YT / TT, whatever is available) + verdict:
-   - Like-to-view: 8%+ "מצוין 🔥", 4-8% "טוב ✅", 2-4% "בינוני", under 2% "חלש".
-   - Share rate 1%+ = "ויראלי פוטנציאלי 🚀".
-   - "הצליח ✅" if 200+ views AND (like ratio 4%+ OR share rate 0.5%+); "לא הצליח ❌" if 200+ views and neither;
-     under 200 views after 24h = "לא קיבל דחיפה מהאלגוריתם"; under 24h old = "מוקדם לשפוט".
+   (IG / YT / TT, whatever is available) + verdict. Benchmarks (realistic for a new faceless facts page, set 2026-12-07):
+   - Like-to-view: 6%+ "מצוין 🔥", 3-6% "טוב ✅", 1.5-3% "בינוני", under 1.5% "חלש".
+   - Share-to-view (the strongest growth signal): 1%+ "ויראלי 🚀", 0.4-1% "טוב", 0.15-0.4% "בינוני", under 0.15% "חלש".
+   - Verdict, judged 24h+ after posting: "הצליח ✅" if 300+ views AND (like ratio 3%+ OR share rate 0.4%+);
+     "לא הצליח ❌" if 300+ views and neither; under 300 views = "לא קיבל דחיפה מהאלגוריתם" (the first 1-2 seconds / hook
+     did not hold people); under 24h old = "מוקדם לשפוט".
+   - Most useful comparison: each video vs the MEDIAN of the account's last 10 videos on the same platform
+     ("פי 2 מהחציון" / "חצי מהחציון"). Mention it for the best and worst video.
 4. Then one line with followers per platform.
 
-## B. TikTok supply check (every report)
-Videos 001-021 were scheduled directly in the TikTok app; the last one there goes out on **2026-12-14**.
-TikTok coverage ends on the later of 2026-12-14 and the date of the latest TikTok post that is scheduled in
-Buffer (TikTok channel `6b1673165ead0a865d41d072`, `list_posts` status `["scheduled"]`).
-If coverage ends tomorrow or earlier (Israel date), put this as the FIRST line of the report:
-`🔴🔴 צריך לחדש סרטוני טיקטוק! הסרטונים בטיקטוק נגמרים ב-<date>`
-and add one line on what to do: approve the TikTok drafts on the approval page
-(https://claude.ai/artifact/Se9rvxTpZoZhwNGXgFzuh7), or schedule more videos in the TikTok app.
+## B. Supply check (every report)
+All three platforms are now fed only from Buffer (the old TikTok-app schedule was deleted on 2026-12-07).
+Look at Buffer `list_posts` status `["scheduled"]` for the org. If, for any platform, nothing is scheduled after
+tomorrow 12:00 Israel time AND no drafts are waiting, put this FIRST in the report:
+`🔴🔴 אין סרטונים מתוזמנים מעבר למחר ב-<platform>!` and one line: approve on
+https://claude.ai/artifact/Se9rvxTpZoZhwNGXgFzuh7 (or say the nightly run failed, if no drafts were made).
 
 ## C. Delivery
 Always finish by sending the report with the PushNotification tool (in <routine_summary> tags),
