@@ -29,9 +29,15 @@ https://claude.ai/artifact/Se9rvxTpZoZhwNGXgFzuh7
       If you are not completely sure a fact is true, verify it with a web search or pick another.
       Look at the latest morning-report learnings if any are noted in `notes.md` (what topics/hooks did best).
    b. Next number = highest existing number + 1 (e.g. `022`). id = `NNN-short-slug`.
-   c. Write `scripts/<id>.json` (see the header of `tools/make_reel.py`): 5-7 lines, about 35-60 words in total.
-      Line 1 is the hook (the wildest claim, under 9 words). Middle lines explain with 1 concrete detail.
-      Last line: "Follow for a new mind-blowing fact every day." Every line gets 1-2 fitting emoji and 1-2 `hl` words.
+   c. Write `scripts/<id>.json` (see the header of `tools/make_reel.py`): 7-10 lines, about 60-90 words (20-30 s).
+      The owner said earlier videos had too little information, so every video must teach something real:
+      - Line 1: the hook (the wildest claim, under 9 words).
+      - Then the WHY / HOW: the actual explanation (the mechanism, cause or story), not a restatement of the hook.
+      - At least 2 concrete specifics: a number, a name, a place, a date, a comparison ("that's like X").
+      - One extra surprising detail near the end (a bonus fact or twist), so viewers who stay are rewarded.
+      - Last line: "Follow for a new mind-blowing fact every day."
+      Keep sentences short and spoken (max ~12 words each); no filler lines like "Crazy, right?".
+      Every line gets 1-2 fitting emoji and 1-2 `hl` words.
       Rotate `theme` (red, blue, purple, green, orange, teal) so neighbours differ.
    d. `pip install --break-system-packages -q kokoro-onnx soundfile` (once), then
       `python3 tools/make_reel.py scripts/<id>.json videos/<id>.mp4`. Must be 12 s or longer.
