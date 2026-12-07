@@ -1,0 +1,62 @@
+{
+ "id": "012-eiffel",
+ "theme": "blue",
+ "lines": [
+  {
+   "text": "The Eiffel Tower grows in summer.",
+   "emoji": "🗼",
+   "hl": [
+    "grows"
+   ]
+  },
+  {
+   "text": "It can get up to 6 inches taller.",
+   "emoji": "📏",
+   "hl": [
+    "6"
+   ]
+  },
+  {
+   "text": "Heat makes the iron expand.",
+   "emoji": "🔥",
+   "hl": [
+    "expand"
+   ]
+  },
+  {
+   "text": "In winter it shrinks back down.",
+   "emoji": "❄️",
+   "hl": [
+    "shrinks"
+   ]
+  },
+  {
+   "text": "It's held together by 2.5 million rivets.",
+   "emoji": "🔩",
+   "hl": [
+    "2.5"
+   ]
+  },
+  {
+   "text": "And it was only supposed to stand for 20 years.",
+   "emoji": "⏳",
+   "hl": [
+    "20"
+   ]
+  },
+  {
+   "text": "It was saved because it made a perfect radio antenna.",
+   "emoji": "📡",
+   "hl": [
+    "radio"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

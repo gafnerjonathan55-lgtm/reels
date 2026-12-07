@@ -1,0 +1,62 @@
+{
+ "id": "010-sloth",
+ "theme": "teal",
+ "lines": [
+  {
+   "text": "Sloths can hold their breath longer than dolphins.",
+   "emoji": "🦥🐬",
+   "hl": [
+    "longer"
+   ]
+  },
+  {
+   "text": "A sloth can stay underwater for up to 40 minutes.",
+   "emoji": "⏱️",
+   "hl": [
+    "40"
+   ]
+  },
+  {
+   "text": "Most dolphins come up for air every 10 minutes or so.",
+   "emoji": "🐬",
+   "hl": [
+    "10"
+   ]
+  },
+  {
+   "text": "Sloths slow their heart rate to a third of normal.",
+   "emoji": "❤️",
+   "hl": [
+    "third"
+   ]
+  },
+  {
+   "text": "And they are surprisingly good swimmers.",
+   "emoji": "🏊",
+   "hl": [
+    "swimmers"
+   ]
+  },
+  {
+   "text": "They move about three times faster in water than on land.",
+   "emoji": "💨",
+   "hl": [
+    "three"
+   ]
+  },
+  {
+   "text": "They only climb down from their tree about once a week, to poop.",
+   "emoji": "🌳",
+   "hl": [
+    "once"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

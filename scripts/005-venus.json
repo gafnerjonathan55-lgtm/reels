@@ -1,0 +1,62 @@
+{
+ "id": "005-venus",
+ "theme": "orange",
+ "lines": [
+  {
+   "text": "A day on Venus is longer than its year.",
+   "emoji": "🪐",
+   "hl": [
+    "longer"
+   ]
+  },
+  {
+   "text": "Venus takes 225 Earth days to orbit the Sun.",
+   "emoji": "☀️",
+   "hl": [
+    "225"
+   ]
+  },
+  {
+   "text": "But it takes 243 days to spin around once.",
+   "emoji": "🔄",
+   "hl": [
+    "243"
+   ]
+  },
+  {
+   "text": "It's the slowest spinning planet we know.",
+   "emoji": "🐢",
+   "hl": [
+    "slowest"
+   ]
+  },
+  {
+   "text": "It also spins backwards.",
+   "emoji": "↩️",
+   "hl": [
+    "backwards"
+   ]
+  },
+  {
+   "text": "So on Venus, the Sun rises in the west.",
+   "emoji": "🌅",
+   "hl": [
+    "west"
+   ]
+  },
+  {
+   "text": "And the surface is about 870 degrees Fahrenheit, hot enough to melt lead.",
+   "emoji": "🔥",
+   "hl": [
+    "870"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "004-sharks",
+ "theme": "blue",
+ "lines": [
+  {
+   "text": "Sharks are older than trees.",
+   "emoji": "🦈🌳",
+   "hl": [
+    "older"
+   ]
+  },
+  {
+   "text": "The first sharks swam about 450 million years ago.",
+   "emoji": "🌊",
+   "hl": [
+    "450"
+   ]
+  },
+  {
+   "text": "The first trees only appeared 60 million years later.",
+   "emoji": "🌲",
+   "hl": [
+    "60"
+   ]
+  },
+  {
+   "text": "So sharks were hunting before forests even existed.",
+   "emoji": "🦈",
+   "hl": [
+    "forests"
+   ]
+  },
+  {
+   "text": "They have survived four mass extinctions.",
+   "emoji": "☄️",
+   "hl": [
+    "four"
+   ]
+  },
+  {
+   "text": "Even the one that wiped out the dinosaurs.",
+   "emoji": "🦖",
+   "hl": [
+    "dinosaurs"
+   ]
+  },
+  {
+   "text": "And one species, the Greenland shark, can live about 400 years.",
+   "emoji": "🧊",
+   "hl": [
+    "400"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

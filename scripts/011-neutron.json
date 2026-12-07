@@ -1,0 +1,62 @@
+{
+ "id": "011-neutron",
+ "theme": "purple",
+ "lines": [
+  {
+   "text": "A sugar cube of this star would weigh a billion tons.",
+   "emoji": "🧊",
+   "hl": [
+    "billion"
+   ]
+  },
+  {
+   "text": "It's called a neutron star.",
+   "emoji": "⭐",
+   "hl": [
+    "neutron"
+   ]
+  },
+  {
+   "text": "It's what's left when a giant star explodes and collapses.",
+   "emoji": "💥",
+   "hl": [
+    "collapses"
+   ]
+  },
+  {
+   "text": "It holds more mass than our Sun.",
+   "emoji": "☀️",
+   "hl": [
+    "more"
+   ]
+  },
+  {
+   "text": "But it's only about 12 miles across, the size of a city.",
+   "emoji": "🏙️",
+   "hl": [
+    "12"
+   ]
+  },
+  {
+   "text": "Its gravity crushes atoms together into pure neutrons.",
+   "emoji": "⚛️",
+   "hl": [
+    "crushes"
+   ]
+  },
+  {
+   "text": "And some neutron stars spin over 700 times per second.",
+   "emoji": "🌀",
+   "hl": [
+    "700"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

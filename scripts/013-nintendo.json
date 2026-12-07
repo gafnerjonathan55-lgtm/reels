@@ -1,0 +1,62 @@
+{
+ "id": "013-nintendo",
+ "theme": "red",
+ "lines": [
+  {
+   "text": "Nintendo is older than the airplane.",
+   "emoji": "🎮✈️",
+   "hl": [
+    "older"
+   ]
+  },
+  {
+   "text": "It was founded in Kyoto, Japan, in 1889.",
+   "emoji": "🏯",
+   "hl": [
+    "1889"
+   ]
+  },
+  {
+   "text": "It started by making playing cards.",
+   "emoji": "🃏",
+   "hl": [
+    "cards"
+   ]
+  },
+  {
+   "text": "Later it tried taxis, love hotels and instant rice.",
+   "emoji": "🚕🍚",
+   "hl": [
+    "taxis"
+   ]
+  },
+  {
+   "text": "All of them failed.",
+   "emoji": "📉",
+   "hl": [
+    "failed"
+   ]
+  },
+  {
+   "text": "Then it switched to toys and video games.",
+   "emoji": "🕹️",
+   "hl": [
+    "games"
+   ]
+  },
+  {
+   "text": "The Game Boy came out in 1989, exactly 100 years after Nintendo began.",
+   "emoji": "🎂",
+   "hl": [
+    "100"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "007-wombat",
+ "theme": "green",
+ "lines": [
+  {
+   "text": "Wombats poop cubes.",
+   "emoji": "🧊",
+   "hl": [
+    "cubes"
+   ]
+  },
+  {
+   "text": "They are the only animal known to do it.",
+   "emoji": "🐾",
+   "hl": [
+    "only"
+   ]
+  },
+  {
+   "text": "Scientists found the secret in 2018.",
+   "emoji": "🔬",
+   "hl": [
+    "2018"
+   ]
+  },
+  {
+   "text": "The end of their intestine has stiff and stretchy sections.",
+   "emoji": "🌀",
+   "hl": [
+    "stiff"
+   ]
+  },
+  {
+   "text": "Those sections squeeze the poop into corners.",
+   "emoji": "📦",
+   "hl": [
+    "corners"
+   ]
+  },
+  {
+   "text": "One wombat makes up to 100 cubes a night.",
+   "emoji": "💩",
+   "hl": [
+    "100"
+   ]
+  },
+  {
+   "text": "Scientists think the flat sides stop them rolling away when wombats mark their turf.",
+   "emoji": "🪨",
+   "hl": [
+    "rolling"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

@@ -141,7 +141,7 @@ def text_layer(word, hl, font_size=104):
 
 def render(script, out_path):
     lines = script["lines"]
-    work = "/tmp/reel_work"
+    work = "/tmp/reel_work/" + script.get("id", "x")
     os.makedirs(work, exist_ok=True)
     wav = os.path.join(work, "voice.wav")
     total, words = tts(lines, wav)

@@ -1,0 +1,62 @@
+{
+ "id": "021-stomach",
+ "theme": "green",
+ "lines": [
+  {
+   "text": "Your stomach replaces its lining every few days.",
+   "emoji": "🔄",
+   "hl": [
+    "few"
+   ]
+  },
+  {
+   "text": "Stomach acid is strong enough to dissolve some metals.",
+   "emoji": "🧪",
+   "hl": [
+    "metals"
+   ]
+  },
+  {
+   "text": "Without protection, it would start digesting itself.",
+   "emoji": "😱",
+   "hl": [
+    "itself"
+   ]
+  },
+  {
+   "text": "So the lining makes a thick layer of mucus.",
+   "emoji": "🛡️",
+   "hl": [
+    "mucus"
+   ]
+  },
+  {
+   "text": "And it constantly replaces the cells that get damaged.",
+   "emoji": "🔧",
+   "hl": [
+    "replaces"
+   ]
+  },
+  {
+   "text": "The surface cells only last about 3 to 5 days.",
+   "emoji": "⏳",
+   "hl": [
+    "3"
+   ]
+  },
+  {
+   "text": "And your stomach can stretch to hold about a gallon.",
+   "emoji": "🥤",
+   "hl": [
+    "gallon"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

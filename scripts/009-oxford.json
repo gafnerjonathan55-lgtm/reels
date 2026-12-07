@@ -1,0 +1,62 @@
+{
+ "id": "009-oxford",
+ "theme": "red",
+ "lines": [
+  {
+   "text": "Oxford University is older than the Aztec Empire.",
+   "emoji": "🎓",
+   "hl": [
+    "older"
+   ]
+  },
+  {
+   "text": "Teaching at Oxford started in 1096.",
+   "emoji": "📜",
+   "hl": [
+    "1096"
+   ]
+  },
+  {
+   "text": "The Aztec capital was founded in 1325.",
+   "emoji": "🏯",
+   "hl": [
+    "1325"
+   ]
+  },
+  {
+   "text": "That's more than 200 years later.",
+   "emoji": "⏳",
+   "hl": [
+    "200"
+   ]
+  },
+  {
+   "text": "Students were studying at Oxford before the Aztecs built their first temple.",
+   "emoji": "📚",
+   "hl": [
+    "before"
+   ]
+  },
+  {
+   "text": "Cambridge exists because of Oxford, too.",
+   "emoji": "🏫",
+   "hl": [
+    "Cambridge"
+   ]
+  },
+  {
+   "text": "In 1209, scholars fled a fight in Oxford and started it.",
+   "emoji": "🏃",
+   "hl": [
+    "1209"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

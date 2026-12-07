@@ -1,0 +1,62 @@
+{
+ "id": "015-butterfly",
+ "theme": "teal",
+ "lines": [
+  {
+   "text": "Butterflies taste with their feet.",
+   "emoji": "🦋👣",
+   "hl": [
+    "feet"
+   ]
+  },
+  {
+   "text": "They have taste sensors on their legs.",
+   "emoji": "🦵",
+   "hl": [
+    "sensors"
+   ]
+  },
+  {
+   "text": "When they land on a leaf, they taste it instantly.",
+   "emoji": "🍃",
+   "hl": [
+    "instantly"
+   ]
+  },
+  {
+   "text": "Females drum on leaves with their feet to check them.",
+   "emoji": "🥁",
+   "hl": [
+    "drum"
+   ]
+  },
+  {
+   "text": "That's how they choose where to lay their eggs.",
+   "emoji": "🥚",
+   "hl": [
+    "eggs"
+   ]
+  },
+  {
+   "text": "They drink through a tongue that works like a straw.",
+   "emoji": "🥤",
+   "hl": [
+    "straw"
+   ]
+  },
+  {
+   "text": "And they can see colors humans can't, like ultraviolet.",
+   "emoji": "🌈",
+   "hl": [
+    "ultraviolet"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

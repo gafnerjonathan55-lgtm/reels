@@ -1,0 +1,62 @@
+{
+ "id": "020-banana-rad",
+ "theme": "orange",
+ "lines": [
+  {
+   "text": "Bananas are radioactive.",
+   "emoji": "🍌☢️",
+   "hl": [
+    "radioactive"
+   ]
+  },
+  {
+   "text": "They contain potassium, and a tiny part of it is radioactive.",
+   "emoji": "⚛️",
+   "hl": [
+    "potassium"
+   ]
+  },
+  {
+   "text": "Big banana shipments have even set off radiation alarms at ports.",
+   "emoji": "🚢",
+   "hl": [
+    "alarms"
+   ]
+  },
+  {
+   "text": "But don't worry, it's completely harmless.",
+   "emoji": "😌",
+   "hl": [
+    "harmless"
+   ]
+  },
+  {
+   "text": "Your body keeps its potassium level steady.",
+   "emoji": "⚖️",
+   "hl": [
+    "steady"
+   ]
+  },
+  {
+   "text": "In fact, you are radioactive too.",
+   "emoji": "🧍",
+   "hl": [
+    "you"
+   ]
+  },
+  {
+   "text": "Thousands of atoms in your body decay every second.",
+   "emoji": "✨",
+   "hl": [
+    "Thousands"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

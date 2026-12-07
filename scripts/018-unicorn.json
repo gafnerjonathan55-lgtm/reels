@@ -1,0 +1,62 @@
+{
+ "id": "018-unicorn",
+ "theme": "blue",
+ "lines": [
+  {
+   "text": "Scotland's national animal is the unicorn.",
+   "emoji": "🦄",
+   "hl": [
+    "unicorn"
+   ]
+  },
+  {
+   "text": "It has been a Scottish symbol for over 600 years.",
+   "emoji": "🏴",
+   "hl": [
+    "600"
+   ]
+  },
+  {
+   "text": "In legends, the unicorn was the strongest animal of all.",
+   "emoji": "💪",
+   "hl": [
+    "strongest"
+   ]
+  },
+  {
+   "text": "Only a king could tame it.",
+   "emoji": "👑",
+   "hl": [
+    "king"
+   ]
+  },
+  {
+   "text": "On the royal coat of arms, it stands next to England's lion.",
+   "emoji": "🦁",
+   "hl": [
+    "lion"
+   ]
+  },
+  {
+   "text": "And it's shown wearing a gold chain.",
+   "emoji": "⛓️",
+   "hl": [
+    "chain"
+   ]
+  },
+  {
+   "text": "Because a free unicorn was thought to be too dangerous.",
+   "emoji": "⚠️",
+   "hl": [
+    "dangerous"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

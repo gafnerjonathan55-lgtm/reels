@@ -1,0 +1,62 @@
+{
+ "id": "016-moon",
+ "theme": "blue",
+ "lines": [
+  {
+   "text": "The Moon is slowly drifting away from us.",
+   "emoji": "🌕",
+   "hl": [
+    "drifting"
+   ]
+  },
+  {
+   "text": "About an inch and a half every year.",
+   "emoji": "📏",
+   "hl": [
+    "inch"
+   ]
+  },
+  {
+   "text": "We know because Apollo astronauts left mirrors on the Moon.",
+   "emoji": "🪞",
+   "hl": [
+    "mirrors"
+   ]
+  },
+  {
+   "text": "Scientists bounce lasers off them to measure the distance.",
+   "emoji": "🔦",
+   "hl": [
+    "lasers"
+   ]
+  },
+  {
+   "text": "It's caused by ocean tides, which also slow Earth's spin.",
+   "emoji": "🌊",
+   "hl": [
+    "tides"
+   ]
+  },
+  {
+   "text": "So days are getting longer, very slowly.",
+   "emoji": "⏰",
+   "hl": [
+    "longer"
+   ]
+  },
+  {
+   "text": "About 1.4 billion years ago, a day on Earth lasted only 18 hours.",
+   "emoji": "🦕",
+   "hl": [
+    "18"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

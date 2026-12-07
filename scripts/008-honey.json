@@ -1,0 +1,62 @@
+{
+ "id": "008-honey",
+ "theme": "orange",
+ "lines": [
+  {
+   "text": "Honey can last thousands of years.",
+   "emoji": "🍯",
+   "hl": [
+    "thousands"
+   ]
+  },
+  {
+   "text": "Archaeologists found pots of honey in Egyptian tombs.",
+   "emoji": "🏺",
+   "hl": [
+    "Egyptian"
+   ]
+  },
+  {
+   "text": "They were around 3,000 years old.",
+   "emoji": "⏳",
+   "hl": [
+    "3,000"
+   ]
+  },
+  {
+   "text": "And the honey was still safe to eat.",
+   "emoji": "😋",
+   "hl": [
+    "safe"
+   ]
+  },
+  {
+   "text": "Honey has so little water that bacteria can't survive in it.",
+   "emoji": "🦠",
+   "hl": [
+    "bacteria"
+   ]
+  },
+  {
+   "text": "Bees also add an enzyme that makes a tiny bit of hydrogen peroxide.",
+   "emoji": "🐝",
+   "hl": [
+    "enzyme"
+   ]
+  },
+  {
+   "text": "And one bee makes only a twelfth of a teaspoon in its whole life.",
+   "emoji": "🥄",
+   "hl": [
+    "twelfth"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}

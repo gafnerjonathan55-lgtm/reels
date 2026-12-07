@@ -1,0 +1,55 @@
+{
+ "id": "014-trees",
+ "theme": "green",
+ "lines": [
+  {
+   "text": "Earth has more trees than the Milky Way has stars.",
+   "emoji": "🌳🌌",
+   "hl": [
+    "more"
+   ]
+  },
+  {
+   "text": "Our galaxy has about 100 to 400 billion stars.",
+   "emoji": "✨",
+   "hl": [
+    "400"
+   ]
+  },
+  {
+   "text": "A 2015 study counted about 3 trillion trees on Earth.",
+   "emoji": "🌍",
+   "hl": [
+    "3"
+   ]
+  },
+  {
+   "text": "That's around 400 trees for every person alive.",
+   "emoji": "🧍",
+   "hl": [
+    "400"
+   ]
+  },
+  {
+   "text": "But there used to be almost twice as many.",
+   "emoji": "📉",
+   "hl": [
+    "twice"
+   ]
+  },
+  {
+   "text": "Humans cut down about 15 billion trees every year.",
+   "emoji": "🪓",
+   "hl": [
+    "15"
+   ]
+  },
+  {
+   "text": "Follow for a new mind-blowing fact every day.",
+   "emoji": "🤯",
+   "hl": [
+    "Follow"
+   ]
+  }
+ ]
+}
