@@ -52,8 +52,8 @@ https://claude.ai/artifact/Se9rvxTpZoZhwNGXgFzuh7
    assets `[{"video":{"url": <video_url>}}]`, text = caption):
    - Instagram: metadata `{"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`
    - YouTube: metadata `{"youtube":{"type":"short","title": <hook, max 90 chars> + " #shorts","categoryId":"27","madeForKids":false,"privacy":"public","isAiGenerated":true}}`
-   - TikTok: ONLY for videos numbered 022 or higher (001-021 were already scheduled in the TikTok app).
-     metadata `{"tiktok":{"isAiGenerated":true,"title": <hook>}}`
+   - TikTok: for EVERY video (the old TikTok-app schedule was deleted on 2026-12-07; 001-003 were the last ones posted from there).
+     Append " #fyp #foryou" to the caption. metadata `{"tiktok":{"isAiGenerated":true,"title": <hook>}}`
    Then tag the Cloudinary asset `buffered` (`manage-asset-tags`, command add, resource_type video).
    If a draft fails, report the error; never retry more than once; never publish.
 6. Never use `shareNow`, never schedule, never edit or delete posts that are already scheduled or sent.
